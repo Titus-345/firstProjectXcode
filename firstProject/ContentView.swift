@@ -8,14 +8,40 @@
 import SwiftUI
 
 struct ContentView: View {
+    //Here are the variables!
+    @State private var part1 = "figure.fencing"
+    @State private var part2 = "figure.archery"
+    @State private var part3 = "figure.hiking"
+    @State private var buttonText = "CLICK ME"
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Button(buttonText) {
+                part1 = "carrot"
+                part2 = "carrot"
+                part3 = "carrot"
+                buttonText = " ";
+            }
+            HStack{
+                Image(systemName: part1)
+                    .resizable()
+                    .scaledToFit()
+                Image(systemName: part2)
+                    .resizable()
+                    .scaledToFit()
+                Image(systemName: part3)
+                    .resizable()
+                    .scaledToFit()
+                
+            }
+            .scaledToFit()
+            .padding(30)
+            .foregroundStyle(Color.cyan)
+        Image(systemName: "hare")
+            .resizable()
+            .scaledToFit()
+            .padding()
+            .foregroundStyle(Color.cyan)
         }
-        .padding()
     }
 }
 
